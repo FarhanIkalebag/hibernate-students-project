@@ -1,6 +1,6 @@
 # Hibernate Student Management Project
 
-This is a beginner-level Hibernate project created to understand the basics of Hibernate ORM and database connectivity using MySQL.
+This is Hibernate ORM project built with Maven and Java, integrating MySQL for database persistence to understand the mechanics of Hibernate, by mapping Java objects to Database as MySQL.
 
 ## Project Description
 In this project, a database named **hibernatedb** is created.  
@@ -52,4 +52,4 @@ This project is created for learning purposes to understand:
 - Database insertion using Hibernate
 
 ## Author
-Beginner Java & Hibernate Learner
+me 
